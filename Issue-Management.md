@@ -6,7 +6,7 @@ We should typically have three milestones:
 
 * the next immediate point release: for issues that are critical or easy to impliment.  Use this milestone when its very likely the work will actually get done in 1-3 months.
 * the next minor release: for issues that have backwards compatability problems or seem likely to get in done in 3-12 months.
-* future: issues that don't have enough info, are waiting on FreeTDS, or just seem like they will take a long time and aren't likely to be gotten to anytime soon.
+* unknown: issues that don't have enough info, are waiting on FreeTDS, or just seem like they will take a long time and aren't likely to be gotten to anytime soon.
 
 ## Labels
 
