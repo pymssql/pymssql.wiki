@@ -20,4 +20,3 @@ I see three different considerations when trying to figure out what issues to wo
 * Priority: based on milestone, try to get issues knocked out for closer milestones before working on later milestones.
 * Status: can the issue be worked immediately or are we waiting on something (more info from OP, FreeTDS, etc.)?
 * Work type: coding or docs?
-* 
