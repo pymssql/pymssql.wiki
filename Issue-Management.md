@@ -10,8 +10,8 @@ We should typically have three milestones:
 
 ## Labels
 
-* we currently have lots of labels, we should consider getting rid of some/most
-* labels are really only helpful as a way to filter issues.  So, it might make sense to label something as FreeBSD, but unless we have someone who is going to look at all the FreeBSD issues, the label doesn't help much.
+* Labels are really only helpful as a way to easily indicate a status or to filter issues.
+* Therefore, labels should be kept to a minimum.  Before creating an issue, ask the question, "will someone ever want to filter on this?"
 
 ## What issues should get worked on?
 
