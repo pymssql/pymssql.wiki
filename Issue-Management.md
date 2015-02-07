@@ -10,8 +10,16 @@ We should typically have three milestones:
 
 ## Labels
 
-* Labels are really only helpful as a way to easily indicate a status or to filter issues.
-* Therefore, labels should be kept to a minimum.  Before creating an issue, ask the question, "will someone ever want to filter on this?"
+Labels are really only helpful as a way to easily indicate a status or to filter issues.  Therefore, labels should be kept to a minimum.  Before creating an issue, ask the question, "will someone ever want to filter on this?"
+
+* Work Type (dark green label)
+   * Bug
+   * Enhancement
+   * Docs
+* Blocking Reasons (red label)
+   * FreeTDS: need a change upstream before work can continue
+   * Feedback Needed: need feedback from the OP before work can continue
+   * Discussion Needed: internal developer discussion & decision needed before work can continue
 
 ## What issues should get worked on?
 
